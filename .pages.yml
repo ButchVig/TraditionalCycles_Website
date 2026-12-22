@@ -1,0 +1,56 @@
+media:
+  input: images/uploads
+  output: images/uploads
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 15MB
+
+content:
+  - name: gallery
+    label: Gallery
+    type: file
+    path: content/gallery.json
+    fields:
+      - name: photos
+        label: Photos
+        description: Add, remove or drag to reorder. The first 8 also appear on the home page.
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+          - name: caption
+            label: Caption (optional)
+            type: string
+
+  - name: blog
+    label: Blog
+    type: file
+    path: content/blog.json
+    fields:
+      - name: posts
+        label: Posts
+        description: Newest posts show first on the site, sorted by date.
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: date
+            label: Date
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: image
+            label: Photo
+            type: image
+          - name: summary
+            label: Short summary (shows on the blog list)
+            type: text
+          - name: body
+            label: Post text
+            description: Leave a blank line between paragraphs.
+            type: text
