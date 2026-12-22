@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "title": "Building an Engine",
+      "date": "2026-07-09",
+      "image": "images/Engines_01.jpg",
+      "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin nec tellus viverra, dignissim turpis at...",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin nec tellus viverra, dignissim turpis at, tincidunt nunc. Sample text: replace with the real post.\n\nEach blank line starts a new paragraph."
+    }
+  ]
+}

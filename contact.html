@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Traditional Cycles</title>
+  <meta name="description" content="Traditional Cycles builds and repairs custom Harley bikes and choppers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kelly+Slab&family=UnifrakturMaguntia&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="index.html"><img src="images/TC_Logo.png" alt="" width="52" height="51">Traditional Cycles</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-top">
+      <h1 class="display-lg">Get in Touch</h1>
+      <div>
+        <h2>Connect with Us</h2>
+        <p>Reach out for custom builds and repair</p>
+      </div>
+    </section>
+
+    <section class="contact-main">
+      <img src="images/P1060094.jpg" alt="The owner standing with a custom Harley">
+
+      <div>
+        <h2>Contact us</h2>
+        <form class="contact-form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="subject" value="New Work Request From Site">
+          <p class="hidden-field" aria-hidden="true">
+            <label>Leave this empty: <input name="bot-field" type="text" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <div class="field">
+            <label for="first-name">First name</label>
+            <input id="first-name" name="first-name" type="text" placeholder="First name" autocomplete="given-name">
+          </div>
+
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="last-name" type="text" placeholder="Last name" autocomplete="family-name">
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel">
+          </div>
+
+          <div class="field full">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Message" required></textarea>
+          </div>
+
+          <div class="field full">
+            <button class="btn" type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="index.html"><img src="images/TC_Logo.png" alt="" width="40" height="40">Traditional Cycles</a>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <p class="copyright">&copy; <span data-year></span> Traditional Cycles</p>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

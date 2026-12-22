@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#d6cdbd"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#b9ae9a" stroke-width="4" stroke-dasharray="16 12"/>
+  <text x="600" y="415" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" letter-spacing="8" fill="#8c8270">PHOTO</text>
+</svg>
